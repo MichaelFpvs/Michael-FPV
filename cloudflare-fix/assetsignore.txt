@@ -1,0 +1,7 @@
+wrangler.jsonc
+package.json
+README.md
+GITHUB-PAGES.md
+netlify.toml
+vercel.json
+.htaccess
