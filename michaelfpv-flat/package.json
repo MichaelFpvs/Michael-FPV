@@ -1,0 +1,8 @@
+{
+  "name": "michael-fpv",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node -e \"console.log('static site, nothing to build')\""
+  }
+}
